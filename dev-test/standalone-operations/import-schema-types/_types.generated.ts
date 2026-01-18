@@ -9,3 +9,9 @@ export type WithVariablesQueryVariables = Exact<{
 }>;
 
 export type WithVariablesQuery = { user: { id: string; name: string } | null };
+
+export type UsersQueryVariables = Exact<{
+  input: Types.UsersInput;
+}>;
+
+export type UsersQuery = { users: Array<{ id: string }> };

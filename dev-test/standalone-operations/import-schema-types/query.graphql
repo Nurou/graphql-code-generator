@@ -4,3 +4,9 @@ query WithVariables($role: UserRole) {
     name
   }
 }
+
+query Users($input: UsersInput!) {
+  users(input: $input) {
+    id
+  }
+}
